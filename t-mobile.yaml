@@ -11,8 +11,8 @@ payload:
   - DOMAIN,epdg.epc.mnc260.mcc310.pub.3gppnetwork.org 
   - DOMAIN,ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
   - DOMAIN,ss.epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org
-  - DOMIAN-KEYWORD,tmobile
-  - DOMIAN-KEYWORD,t-mobile
+  - DOMAIN-KEYWORD,tmobile
+  - DOMAIN-KEYWORD,t-mobile
   - IP-CIDR,172.58.0.0/15
   - IP-CIDR,65.76.0.0/16
   - IP-CIDR,74.60.0.0/16
